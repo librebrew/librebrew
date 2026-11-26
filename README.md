@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hello, I'm Librebrew.
 
-<!--
-**librebrew/librebrew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 14 year old programmer and hobbyist engineer.
+Here are the things that I "like" to do in my spare time:
 
-Here are some ideas to get you started:
+- Operating Systems Development
+- General advanced engineering (see below)
+- Coffee specialization (i like coffee)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Types of engineering I do in my spare time:
+- Structural engineering
+- Mechanical engineering
+- Electrical engineering
+- Software engineering
+- Computer engineering
+- Network engineering
+
+I also run and maintain a FOSS-dedicated software organization ever since I was 12. More information can be found [here.](https://orizonsoftwarefoundation.org)
+
+All-in-all, I like messing around with computers, servers, switches, and the nitty-gritty details you can find in both mechanical and structural engineering.
