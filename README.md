@@ -1,21 +1,28 @@
 ## Hello, I'm Librebrew.
 
-I'm a 14 year old programmer and hobbyist engineer.
-Here are the things that I "like" to do in my spare time:
+I do programming and engineering work at 14 as a hobby, because I'm a masochist.
 
-- Operating Systems Engineering
+Here are the things I enjoy doing in my spare time, from high to low level:
+
+- Web development (HTML/CSS, JS, and PHP)
 - Low-level programming (such as C and Assembly)
-- General advanced engineering (see below)
-- Coffee specialization (i like coffee)
+- Operating Systems Engineering (such as [OSFIX](https://github.com/Orizon-Software-Foundation/OSFIX-Operating-System), my own OS)
+- Miscellaneous engineering (see below)
 
-Types of engineering I do in my spare time:
+
+Types of miscellaneous engineering I do as a hobby, in order of most to least favorite:
+- Network engineering
+- Software engineering
+- Electrical engineering
+- Computer engineering
 - Structural engineering
 - Mechanical engineering
-- Electrical engineering
-- Software engineering
-- Computer engineering
-- Network engineering
+
+Everything else I like/do:
+- Nature and scenery photography
+- Coffee specialization (i like coffee)
+
 
 I also run and maintain a FOSS-dedicated software organization since 15/11/2024. More information can be found [here.](https://orizonsoftwarefoundation.org)
 
-All-in-all, I like messing around with computers, servers, switches, and the nitty-gritty details you can find in general engineering.
+All in all, I enjoy messing around with computers, servers, switches, and the nitty-gritty details you can find in general engineering.
