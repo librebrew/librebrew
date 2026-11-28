@@ -3,7 +3,7 @@
 I'm a 14 year old programmer and hobbyist engineer.
 Here are the things that I "like" to do in my spare time:
 
-- Operating Systems Development
+- Operating Systems Engineering
 - Low-level programming (such as C and Assembly)
 - General advanced engineering (see below)
 - Coffee specialization (i like coffee)
