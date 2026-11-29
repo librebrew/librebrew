@@ -1,6 +1,6 @@
 ## Hello, I'm Librebrew.
 
-I do programming and engineering work at 14 as a hobby, because I'm a masochist.
+I do programming and engineering work as a 14 year old, as a hobby, because I'm a masochist.
 
 Here are the things I enjoy doing in my spare time, from high to low level:
 
