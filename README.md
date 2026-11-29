@@ -24,6 +24,7 @@ Types of miscellaneous engineering I do as a hobby, in order of most to least fa
 - Mechanical engineering
 
 Everything else I like/do:
+- 3D Modeling (usually in Blender) 
 - Nature and scenery photography
 - Coffee specialization (i like coffee)
  
