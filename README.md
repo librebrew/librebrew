@@ -9,6 +9,11 @@ Here are the things I enjoy doing in my spare time, from high to low level:
 - Operating Systems Engineering (such as [OSFIX](https://github.com/Orizon-Software-Foundation/OSFIX-Operating-System), my own OS)
 - Miscellaneous engineering (see below)
 
+Programming languages I know:
+- C, C++, C#
+- x86_64 NASM Assembly, ARM64 Assembly, Fortran
+- Small Basic, Zig
+- HTML/CSS, JS, TS, PHP
 
 Types of miscellaneous engineering I do as a hobby, in order of most to least favorite:
 - Network engineering
@@ -21,7 +26,7 @@ Types of miscellaneous engineering I do as a hobby, in order of most to least fa
 Everything else I like/do:
 - Nature and scenery photography
 - Coffee specialization (i like coffee)
-
+ 
 
 I also run and maintain a FOSS-dedicated software organization since 15/11/2024. More information can be found [here.](https://orizonsoftwarefoundation.org)
 
