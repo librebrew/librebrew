@@ -1,18 +1,19 @@
 ## Hello, I'm Librebrew.
 
-I do programming and engineering work as a 14 year old, as a hobby, because I'm a masochist.
+![Visitor Counter](https://anime-counter.lulushu.workers.dev/@librebrew?scale=2&theme=flat&icon=%F0%9F%9B%A0%EF%B8%8F+&color=f5f5f5&bg=ffffffffffffffff&stroke=05c3fc&animation=slide)
+
+I do hobby programming and engineering work as a 14 year old, because I'm a masochist.
 
 Here are the things I enjoy doing in my spare time, from high to low level:
-
 - Web development (HTML/CSS, JS, and PHP)
 - Low-level programming (such as C and Assembly)
 - Operating Systems Engineering (such as [OSFIX](https://github.com/Orizon-Software-Foundation/OSFIX-Operating-System), my own OS)
-- Miscellaneous engineering (see below)
+- Miscellaneous engineering (such as the [LibreMobile](https://github.com/librebrew/LibreMobile), see below)
 
 Programming languages I know:
 - C, C++, C#
-- x86_64 NASM Assembly, ARM64 Assembly, Fortran
-- Small Basic, Zig
+- x86_64 NASM Assembly, AArch64 Assembly
+- Small Basic, Python, Zig
 - HTML/CSS, JS, TS, PHP
 
 Types of miscellaneous engineering I do as a hobby, in order of most to least favorite:
