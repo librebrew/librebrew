@@ -2,7 +2,7 @@
 
 ![Visitor Counter](https://anime-counter.lulushu.workers.dev/@librebrew?scale=2&theme=flat&icon=%F0%9F%9B%A0%EF%B8%8F+&color=f5f5f5&bg=ffffffffffffffff&stroke=05c3fc&animation=slide)
 
-I do hobby programming and engineering work as a 14 year old, because I'm a masochist.
+I do hobby programming and engineering work in my spare time, because I'm a masochist.
 
 Here are the things I enjoy doing in my spare time, from high to low level:
 - Web development (HTML/CSS, JS, and PHP)
@@ -27,6 +27,7 @@ Types of miscellaneous engineering I do as a hobby, in order of most to least fa
 Everything else I like/do:
 - 3D Modeling (usually in Blender) 
 - Nature and scenery photography
+- Carpentry and wood-working
 - Coffee specialization (i like coffee)
  
 
