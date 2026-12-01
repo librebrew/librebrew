@@ -8,7 +8,7 @@ Here are the things I enjoy doing in my spare time, from high to low level:
 - Web development (HTML/CSS, JS, and PHP)
 - Low-level programming (such as C and Assembly)
 - Operating Systems Engineering (such as [OSFIX](https://github.com/Orizon-Software-Foundation/OSFIX-Operating-System), my own OS)
-- Miscellaneous engineering (such as the [LibreMobile](https://github.com/librebrew/LibreMobile), see below)
+- Miscellaneous engineering (such as the [LibreMobile](https://github.com/librebrew/LibreMobile) and the [PIXIE](https://github.com/librebrew/PIXIE), see below)
 
 Programming languages I know:
 - C, C++, C#
