@@ -8,7 +8,7 @@ Here are the things I enjoy doing in my spare time, from high to low level:
 - Web development (HTML/CSS, JS, and PHP)
 - Low-level programming (such as C and Assembly)
 - Operating Systems Engineering (such as [OSFIX](https://github.com/Orizon-Software-Foundation/OSFIX-Operating-System), my own OS)
-- Miscellaneous engineering (such as the [LibreMobile](https://github.com/librebrew/LibreMobile) and the [PIXIE](https://github.com/librebrew/PIXIE), see below)
+- Miscellaneous engineering (such as the [LibreMobile](https://github.com/librebrew/LibreMobile) and the [PIXIE](https://github.com/librebrew/PIXIE))
 
 Programming languages I know:
 - C, C++, C#
@@ -33,4 +33,6 @@ Everything else I like/do:
 
 I also run and maintain a FOSS-dedicated software organization since 15/11/2024. More information can be found [here.](https://orizonsoftwarefoundation.org)
 
-All in all, I enjoy messing around with computers, servers, switches, and the nitty-gritty details you can find in general engineering.
+**Ultimately, my core principles are that users should be free to inspect, modify, and redistribute the very software they use every day.** The entire idea of corpo-slop nonsense maintained by billion dollar corporations that shove their software down users' throats without a second thought is just not the way to go as a society. I personally think that the corporate lackeys that control companies like this should get off their asses and actually publish FOSS code that benefits user and developer as a whole. Like, actually do stuff. Don't just sit there commanding your engineers to add AI slop to your products and pretend that users actually like your unwanted slopified changes. They don't. That's why people use Linux. People spend their entire lives studying computer science and building amazing things on their own, only to be turned into nothing but a mind zombie by the tech bros in charge that think that AI is the future. Spoiler alert: It really isn't. AI should be nothing more than a tool, like the hammers and wrenches people use every day. The moment you start incorporating your slop generators into things that don't even require AI, people will stop using your products.
+
+Write FOSS, people.
