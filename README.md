@@ -13,8 +13,8 @@ Here are the things I enjoy doing in my spare time, from high to low level:
 Programming languages I know:
 - C, C++, C#
 - x86_64 NASM Assembly, AArch64 Assembly
-- Small Basic, Python, Zig
-- HTML/CSS, JS, TS, PHP
+- Small Basic, Visual Basic, Python, Zig
+- HTML/CSS, JS, TS, PHP, MySQL
 
 Types of miscellaneous engineering I do as a hobby, in order of most to least favorite:
 - Network engineering
