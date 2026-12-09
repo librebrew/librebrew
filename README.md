@@ -21,7 +21,6 @@ Types of miscellaneous engineering I do as a hobby, in order of most to least fa
 - Software engineering
 - Electrical engineering
 - Computer engineering
-- Structural engineering
 - Mechanical engineering
 
 Everything else I like/do:
